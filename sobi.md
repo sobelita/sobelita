@@ -1,3 +1,7 @@
+Hi, SOBI, I want to discuss something with you.
+I tried to contact you but cannot send friend request on discord.
+Send me friend request on discord: lovecigare
+
 - 👋 Hi, I’m SOBI !!
 - 👀 I’m interested in ...pretty much everything..
 - 🌱 I’m currently learning ...everything since im just starting but i'm looking forward to creating a kpop card bot on discord.
